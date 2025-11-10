@@ -1,0 +1,31 @@
+body {
+  font-family:'Arial';
+  margin: 0px;
+  background-color:#fbf0b252;
+}
+
+.caja{
+  padding: 10px;
+  margin: 10px;
+  border-radius: 6px;
+  background-color: #8C6A5D;
+}
+.cajaForm{
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #FBF0B2;
+  border-radius: 6px;
+  background-color: #FBF0B2;
+}
+
+.signin_input{
+  background-color:#8C6A5D;
+  border-color:#8c6a5d;
+  color: #FBF0B2;
+   &:hover {
+    background-color: #e3a7d0;
+    border-color: #e3a7d0;
+    box-shadow: 0 4px 8px;
+    color: black;
+  }
+}

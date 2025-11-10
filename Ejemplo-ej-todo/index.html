@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Hace que la página sea adaptable a distintos tamaños de pantalla (responsiva) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Se enlaza el archivo CSS externo donde se encuentran los estilos -->
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+
+<body>
+
+    <!-- Formulario con id "formulario", este id es usado en el JavaScript
+         para acceder al formulario y manejar el evento submit -->
+    <form id="formulario">
+        <!-- Input para el nombre de usuario.
+             name="username" es importante porque en JS se accede como e.target.username.value -->
+        <input type="text" autocomplete="on" name="username" class="input" placeholder="Username">
+
+        <!-- Input para la contraseña.
+             type="password" oculta los caracteres que el usuario escribe -->
+        <input type="password" autocomplete="off" name="password" class="input" placeholder="password">
+
+        <!-- Botón de envío del formulario -->
+        <input type="submit" class="button" value="Enviar">
+    </form>
+
+    <!-- Contenedor del mensaje tipo "toast".
+         Se oculta inicialmente por CSS y se muestra dinámicamente desde JS -->
+    <div class="toast" id="toast">
+
+        <!-- Texto del mensaje del toast. En el JS se reemplaza su contenido -->
+        <div class="toast-content">
+            This is a toast message.
+        </div>
+
+        <!-- Icono que acompaña al toast (SVG vectorial).
+             Puede representar éxito, alerta, error, etc., dependiendo del contexto -->
+        <div class="toast-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0h24v24H0z" fill="none"></path>
+                <path
+                    d="M15.795 8.342l-5.909 9.545a1 1 0 0 1-1.628 0l-3.182-4.909a1 1 0 0 1 1.629-1.165l2.556 3.953L14.165 7.51a1 1 0 0 1 1.63 1.165z">
+                </path>
+            </svg>
+        </div>
+    </div>
+
+</body>
+
+<!-- Se enlaza el archivo JavaScript donde se encuentra la lógica del login y el toast.
+     type="module" permite usar import/export en el JS -->
+<script type="module" src="./assets/js/module/"></script>
+
+
+</html>

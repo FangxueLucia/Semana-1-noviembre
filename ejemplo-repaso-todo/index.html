@@ -1,0 +1,48 @@
+<!-- hacer en 1 index.html 2 formularios, uno que representa el login y otro que representa el registro,
+dividanlo por pestañas o botones de modo que al presionar el de login desaparezca el de 
+registro y viceversa, usar en este caso clases y no funciones, de modo que exista 1 clase que tenga 
+2 métodos uno para el login y otro para el registro, de modo que cada método tenga 
+su lógica para mostrar un toast, dígase el de login indique con un toast si el usuario a
+logueado o no y con el de registro si este se pudo guardar o no, tomen como ejemplo los 
+ejercicios de la clase de ayer sobre “clases” y los ejercicios hechos hoy durante el repaso para hacerlo -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Ejercicio Repaso de Todo</title>
+	<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+<div class="caja">
+	<button class="signin_input cajaForm" id="login">Login</button>
+	<button class="signin_input cajaForm" id="registrarse">Regístrate</button>
+</div>
+<div class="caja" id="iniciarSesion" style="visibility: hidden;">
+	<form id="formulario">
+		<input type="text" placeholder="Usuario" class="cajaForm" name="usuario">
+		<input type="password" placeholder="Contraseña" class="cajaForm" name="Contraseña">
+		<input type="submit" value="Enviar" class="cajaForm signin_input" id="Enviar">
+	</form>
+</div>
+<div class="caja" id="registro" style="visibility: hidden;">
+	<form id="formulario2">
+		<input type="text" placeholder="Nombre de Usuario" class="cajaForm" name="usuario">
+		<input type="password" placeholder="Contraseña" class="cajaForm" name="contraseña">
+		<input type="email" placeholder="Email" class="cajaForm" name="email">
+		<input type="text" placeholder="Edad" class="cajaForm" name="edad">
+		<input type="submit" value="Enviar" class="cajaForm signin_input" id="submit">
+	</form>
+</div>
+<div class="toast_content" id="toast">
+	
+</div>
+</body>
+
+<script type="module" src="assets/js/modulo/modulo.js"></script>
+
+</html>
